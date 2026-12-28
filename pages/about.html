@@ -1,95 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Dua Hassan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-   <title>About Me | Dua Hassan</title>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
 
-    <link rel="stylesheet" href="../styles/style.css">
-   
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #38bdf8;
+            text-decoration: none;
+            letter-spacing: 0.4px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.75rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #38bdf8;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 900px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 3rem 2rem 4rem;
+            flex: 1;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            color: #f8fafc;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .page-subtitle {
+            color: #38bdf8;
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 2.25rem;
+        }
+
+        .content-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            padding: 2.25rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        }
+
+        .content-card p {
+            color: #cbd5e1;
+            font-size: 1.03rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .content-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.25rem;
+            margin-top: 2rem;
+        }
+
+        .stat-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 1.4rem;
+        }
+
+        .stat-card h3 {
+            color: #38bdf8;
+            font-size: 1.15rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-card p {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        .actions {
+            margin-top: 2.25rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.8rem 1.6rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: transform 0.15s, opacity 0.15s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+
+        .btn-primary {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .btn-secondary {
+            border: 1px solid #334155;
+            color: #f8fafc;
+            background: #1e293b;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+            .content-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
 </head>
-
-
-
 <body>
-    <nav>
+    <nav id="top">
+        <a href="index.html" class="logo">Dua Hassan</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About Me</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="project.html">Projects</a></li>
+        </ul>
+    </nav>
 
-    <ul>
+    <main class="container">
+        <h1 class="page-title">About Me</h1>
+        <p class="page-subtitle">BSc (Hons) Computer Science Student &middot; University Academy 92 Manchester</p>
 
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="about.html">About Me</a></li>
-
-        <li><a href="education.html">Education</a></li>
-
-        <li><a href="experience.html">Experience</a></li>
-
-        <li><a href="skills.html">Skills</a></li>
-
-        <li><a href="project.html">Projects</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-    </ul>
-
-</nav>
-
-<section id="about">
-
-    
-    <h2>About Me</h2>
-
-
-<p>
-    I am a Computer Science student at University Academy 92 Manchester,
-    studying BSc (Hons) Computer Science. I am currently developing my
-    foundations in programming, problem solving and software development.
-</p>
-
-<p>
-    My academic journey started in Health and Social Care, where I
-    completed a Level 3 Extended Diploma. During this time, I completed
-    175 hours of placement experience in a nursery school over two years.
-    Although I valued the experience I gained, I realised that I wanted
-    to pursue a different career and became increasingly interested in
-    technology and programming.
-</p>
-
-<p>
-    I am particularly interested in software development and
-    artificial intelligence and machine learning. I am still exploring
-    the different areas of Computer Science and looking forward to
-    discovering which areas interest me most throughout my degree.
-</p>
-
-<p>
-    During my first year, my goals are to become a stronger programmer,
-    build several meaningful projects and develop my understanding of
-    data structures and algorithms. I am also working towards securing
-    a software engineering or technology internship for summer 2027.
-</p>
-
-</section>
-    
-<footer>
-
-    <p>
-        &copy; 2026 Dua Hassan
-    </p>
-
-    <p>
-        <a href="#home">Back to top</a>
-    </p>
-
-</footer>
-
-</body>
-
-</html>
-
-        
-    
+        <div class="content-card">
+            <p>
+                I am a Computer Science student at University Academy 92 Manchester, studying
+                BSc (Hons) Computer Science. I am currently developing my foundations in
+                programming, problem solving and software development.
+            </p>
+            <p>
+                My academic journey started in Health and Social Care, where I completed a
+                Level 3 Extended Diploma. During this time, I completed 175 hours of placement
+                experience in a nursery school over two years. Although I valued the experience
+                I gained, I realised that I
