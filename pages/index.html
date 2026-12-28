@@ -18,29 +18,30 @@
             line-height: 1.6;
         }
 
+        /* Navigation */
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
             max-width: 1100px;
             margin: 0 auto;
-            padding: 1.25rem 2rem;
+            padding: 1.5rem 2rem;
             flex-wrap: wrap;
             gap: 1rem;
         }
 
         .logo {
             font-weight: 700;
-            font-size: 1.2rem;
+            font-size: 1.25rem;
             color: #38bdf8;
             text-decoration: none;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
         }
 
         nav ul {
             list-style: none;
             display: flex;
-            gap: 1.5rem;
+            gap: 1.75rem;
             flex-wrap: wrap;
         }
 
@@ -48,6 +49,7 @@
             color: #cbd5e1;
             text-decoration: none;
             font-size: 0.95rem;
+            font-weight: 500;
             transition: color 0.2s;
         }
 
@@ -55,12 +57,13 @@
             color: #38bdf8;
         }
 
+        /* Hero Section */
         .hero {
             max-width: 1100px;
             margin: 0 auto;
-            padding: 4rem 2rem 3rem;
+            padding: 4rem 2rem 3.5rem;
             display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
+            grid-template-columns: 1.15fr 0.85fr;
             gap: 3rem;
             align-items: center;
         }
@@ -71,21 +74,22 @@
             color: #38bdf8;
             padding: 0.35rem 0.9rem;
             border-radius: 999px;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             font-weight: 600;
             margin-bottom: 1.25rem;
-            border: 1px solid rgba(56, 189, 248, 0.25);
+            border: 1px solid rgba(56, 189, 248, 0.3);
         }
 
         h1 {
-            font-size: 3rem;
-            line-height: 1.15;
+            font-size: 3.1rem;
+            line-height: 1.12;
             color: #f8fafc;
             margin-bottom: 0.75rem;
+            letter-spacing: -0.5px;
         }
 
         h2 {
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             font-weight: 500;
             color: #94a3b8;
             margin-bottom: 1.5rem;
@@ -93,9 +97,9 @@
 
         .hero p {
             color: #cbd5e1;
-            font-size: 1.05rem;
+            font-size: 1.03rem;
             margin-bottom: 2rem;
-            max-width: 560px;
+            max-width: 540px;
         }
 
         .home-buttons {
@@ -129,24 +133,63 @@
             background: #1e293b;
         }
 
-        .hero-image {
-            width: 100%;
-            border-radius: 16px;
+        /* Built-in Code Card (Replaces watermarked image) */
+        .code-window {
+            background: #1e293b;
             border: 1px solid #334155;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
-            object-fit: cover;
-            max-height: 360px;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 24px 48px rgba(0, 0, 0, 0.4);
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+            font-size: 0.9rem;
         }
 
-        .skills-bar {
+        .code-header {
+            background: #0f172a;
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            border-bottom: 1px solid #334155;
+        }
+
+        .dot {
+            width: 11px;
+            height: 11px;
+            border-radius: 50%;
+        }
+
+        .dot-red { background: #ef4444; }
+        .dot-yellow { background: #f59e0b; }
+        .dot-green { background: #22c55e; }
+
+        .code-title {
+            margin-left: 0.6rem;
+            color: #64748b;
+            font-size: 0.8rem;
+        }
+
+        .code-body {
+            padding: 1.5rem;
+            color: #e2e8f0;
+            line-height: 1.75;
+        }
+
+        .kw { color: #c084fc; }
+        .var { color: #38bdf8; }
+        .str { color: #4ade80; }
+        .key { color: #f8fafc; }
+
+        /* Skills Grid */
+        .skills-section {
             max-width: 1100px;
-            margin: 1rem auto 3rem;
+            margin: 1rem auto 4rem;
             padding: 0 2rem;
         }
 
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 1.25rem;
         }
 
@@ -154,20 +197,26 @@
             background: #1e293b;
             border: 1px solid #334155;
             border-radius: 12px;
-            padding: 1.5rem;
+            padding: 1.6rem;
+            transition: border-color 0.2s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
         }
 
         .card h3 {
             color: #38bdf8;
             font-size: 1.05rem;
-            margin-bottom: 0.4rem;
+            margin-bottom: 0.5rem;
         }
 
         .card p {
             color: #94a3b8;
-            font-size: 0.9rem;
+            font-size: 0.92rem;
         }
 
+        /* Footer */
         footer {
             text-align: center;
             padding: 2rem;
@@ -181,14 +230,14 @@
             text-decoration: none;
         }
 
+        /* Mobile */
         @media (max-width: 768px) {
             .hero {
                 grid-template-columns: 1fr;
                 padding-top: 2.5rem;
-                text-align: left;
             }
             h1 {
-                font-size: 2.25rem;
+                font-size: 2.3rem;
             }
         }
     </style>
@@ -209,9 +258,9 @@
 
     <section class="hero">
         <div>
-            <span class="badge">Available for Web & Python Projects</span>
+            <span class="badge">Available for Web &amp; Python Projects</span>
             <h1>Dua Hassan</h1>
-            <h2>Web Developer & BSc Computer Science Student at UA92</h2>
+            <h2>Web Developer &amp; BSc Computer Science Student at UA92</h2>
             <p>
                 I build clean, responsive webpages with HTML, CSS, and JavaScript, and write
                 structured Python scripts, algorithms, and software designs—combining technical
@@ -222,33 +271,36 @@
                 <a href="about.html" class="btn btn-secondary">About Me</a>
             </div>
         </div>
-        <div>
-            <img src="../images/code.jpg" alt="Coding and technology" class="hero-image">
+
+        <div class="code-window">
+            <div class="code-header">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="code-title">developer.js</span>
+            </div>
+            <div class="code-body">
+                <div><span class="kw">const</span> <span class="var">developer</span> = {</div>
+                <div>&nbsp;&nbsp;<span class="key">name</span>: <span class="str">"Dua Hassan"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="key">study</span>: <span class="str">"BSc Computer Science (UA92)"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="key">skills</span>: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>, <span class="str">"Python"</span>],</div>
+                <div>&nbsp;&nbsp;<span class="key">focus</span>: <span class="str">"Clean, Accessible Web"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="key">ready</span>: <span class="kw">true</span></div>
+                <div>};</div>
+            </div>
         </div>
     </section>
 
-    <section class="skills-bar">
+    <section class="skills-section">
         <div class="skills-grid">
             <div class="card">
                 <h3>Front-End Web</h3>
                 <p>Responsive landing pages, HTML5, CSS3, JavaScript interactivity, and clean UI layouts.</p>
             </div>
             <div class="card">
-                <h3>Python & Logic</h3>
+                <h3>Python &amp; Logic</h3>
                 <p>Scripts, automation, bug fixes, algorithmic problem-solving, and structured code.</p>
             </div>
             <div class="card">
-                <h3>Software Design</h3>
-                <p>Clear flowcharts, pseudocode, and accessible design informed by Health & Social Care.</p>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Dua Hassan &middot; <a href="#home">Back to top</a></p>
-    </footer>
-</body>
-</html>
-
-        
-
+                <h3>Accessible Design</h3>
+                <p>Clear flowcharts, pseudocode, and user-first design informed by Health
