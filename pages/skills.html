@@ -1,205 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skills | Dua Hassan</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background: #0f172a;
-            color: #e2e8f0;
-            line-height: 1.7;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        /* Navigation */
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1100px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 1.5rem 2rem;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .logo {
-            font-weight: 700;
-            font-size: 1.25rem;
-            color: #38bdf8;
-            text-decoration: none;
-            letter-spacing: 0.4px;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 1.75rem;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: #cbd5e1;
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        nav a:hover,
-        nav a.active {
-            color: #38bdf8;
-        }
-
-        /* Main Content */
-        .container {
-            max-width: 1100px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 3rem 2rem 4rem;
-            flex: 1;
-        }
-
-        .badge {
-            display: inline-block;
-            background: rgba(56, 189, 248, 0.12);
-            color: #38bdf8;
-            padding: 0.35rem 0.9rem;
-            border-radius: 999px;
-            font-size: 0.82rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            border: 1px solid rgba(56, 189, 248, 0.3);
-        }
-
-        .page-title {
-            font-size: 2.6rem;
-            color: #f8fafc;
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.5px;
-        }
-
-        .page-subtitle {
-            color: #94a3b8;
-            font-size: 1.05rem;
-            margin-bottom: 2.25rem;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .card {
-            background: #1e293b;
-            border: 1px solid #334155;
-            border-radius: 14px;
-            padding: 1.85rem;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-            transition: border-color 0.2s, transform 0.2s;
-        }
-
-        .card:hover {
-            border-color: #38bdf8;
-            transform: translateY(-3px);
-        }
-
-        .card h2 {
-            color: #38bdf8;
-            font-size: 1.25rem;
-            margin-bottom: 1rem;
-        }
-
-        .content-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.65rem;
-        }
-
-        .content-list li {
-            color: #cbd5e1;
-            font-size: 0.97rem;
-            padding-left: 1.4rem;
-            position: relative;
-        }
-
-        .content-list li::before {
-            content: "▸";
-            color: #38bdf8;
-            position: absolute;
-            left: 0;
-            font-weight: bold;
-        }
-
-        .actions {
-            margin-top: 2.5rem;
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 0.8rem 1.6rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: transform 0.15s, opacity 0.15s;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            opacity: 0.92;
-        }
-
-        .btn-primary {
-            background: #38bdf8;
-            color: #0f172a;
-        }
-
-        .btn-secondary {
-            border: 1px solid #334155;
-            color: #f8fafc;
-            background: #1e293b;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            border-top: 1px solid #1e293b;
-            color: #64748b;
-            font-size: 0.9rem;
-        }
-
-        footer a {
-            color: #38bdf8;
-            text-decoration: none;
-        }
-
-        @media (max-width: 768px) {
-            .page-title {
-                font-size: 2rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Dua Hassan</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #e2e8f0; line-height: 1.7; min-height: 100vh; display: flex; flex-direction: column; }
+    nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; width: 100%; margin: 0 auto; padding: 1.5rem 2rem; flex-wrap: wrap; gap: 1rem; }
+    .logo { font-weight: 700; font-size: 1.25rem; color: #38bdf8; text-decoration: none; }
+    nav ul { list-style: none; display: flex; gap: 1.75rem; flex-wrap: wrap; }
+    nav a { color: #cbd5e1; text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #38bdf8; }
+    .container { max-width: 1100px; width: 100%; margin: 0 auto; padding: 3rem 2rem 4rem; flex: 1; }
+    .badge { display: inline-block; background: rgba(56,189,248,0.12); color: #38bdf8; padding: 0.35rem 0.9rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 1rem; border: 1px solid rgba(56,189,248,0.3); }
+    .page-title { font-size: 2.6rem; color: #f8fafc; margin-bottom: 0.5rem; }
+    .page-subtitle { color: #94a3b8; font-size: 1.05rem; margin-bottom: 2.25rem; }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 1.85rem; transition: border-color 0.2s, transform 0.2s; }
+    .card:hover { border-color: #38bdf8; transform: translateY(-3px); }
+    .card h2 { color: #38bdf8; font-size: 1.25rem; margin-bottom: 1rem; }
+    .content-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+    .content-list li { color: #cbd5e1; font-size: 0.97rem; padding-left: 1.4rem; position: relative; }
+    .content-list li::before { content: "▸"; color: #38bdf8; position: absolute; left: 0; font-weight: bold; }
+    .actions { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn-primary { background: #38bdf8; color: #0f172a; }
+    .btn-secondary { border: 1px solid #334155; color: #f8fafc; background: #1e293b; }
+    footer { text-align: center; padding: 2rem; border-top: 1px solid #1e293b; color: #64748b; font-size: 0.9rem; }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
 </head>
 <body>
-    <nav id="top">
-        <a href="index.html" class="logo">Dua Hassan</a>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            
+  <nav id="top">
+    <a href="index.html" class="logo">Dua Hassan</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="project.html">Projects</a></li>
+    </ul>
+  </nav>
+  <main class="container">
+    <span class="badge">Technical &amp; Transferable Strengths</span>
+    <h1 class="page-title">Skills</h1>
+    <p class="page-subtitle">Core programming, front-end web development, and human-centred design capabilities.</p>
+    <div class="skills-grid">
+      <article class="card">
+        <h2>Web Development</h2>
+        <ul class="content-list">
+          <li>HTML5 &amp; semantic markup</li>
+          <li>CSS3 &amp; responsive layouts</li>
+          <li>JavaScript fundamentals</li>
+          <li>Clean, accessible UI design</li>
+          <li>GitHub Pages deployment</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Programming &amp; Logic</h2>
+        <ul class="content-list">
+          <li>Python scripting &amp; fundamentals</li>
+          <li>String manipulation &amp; control flow</li>
+          <li>Algorithm design &amp; problem solving</li>
+          <li>Pseudocode &amp; flowcharts</li>
+          <li>Debugging &amp; structured code</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Professional Skills</h2>
+        <ul class="content-list">
+          <li>Accessibility &amp; inclusive awareness</li>
+          <li>Logical &amp; analytical thinking</li>
+          <li>Clear written communication</li>
+          <li>Teamwork &amp; collaboration</li>
+          <li>Organisation &amp; time management</li>
+        </ul>
+      </article>
+    </div>
+    <div class="actions">
+      <a href="project.html" class="btn btn-primary">View My Projects</a>
+      <a href="about.html" class="btn btn-secondary">About Me</a>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Dua Hassan &middot; <a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>
