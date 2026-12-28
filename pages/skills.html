@@ -1,99 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Skills | Dua Hassan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    <link rel="stylesheet" href="../styles/style.css">
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
 
-    
-   
-</head>
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
 
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #38bdf8;
+            text-decoration: none;
+            letter-spacing: 0.4px;
+        }
 
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.75rem;
+            flex-wrap: wrap;
+        }
 
-<body>
-    <nav>
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
 
-    <ul>
+        nav a:hover,
+        nav a.active {
+            color: #38bdf8;
+        }
 
-        <li><a href="index.html">Home</a></li>
+        /* Main Content */
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 3rem 2rem 4rem;
+            flex: 1;
+        }
 
-        <li><a href="about.html">About Me</a></li>
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.12);
+            color: #38bdf8;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
 
-        <li><a href="education.html">Education</a></li>
+        .page-title {
+            font-size: 2.6rem;
+            color: #f8fafc;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
 
-        <li><a href="experience.html">Experience</a></li>
+        .page-subtitle {
+            color: #94a3b8;
+            font-size: 1.05rem;
+            margin-bottom: 2.25rem;
+        }
 
-        <li><a href="skills.html">Skills</a></li>
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 1.5rem;
+        }
 
-        <li><a href="project.html">Projects</a></li>
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            padding: 1.85rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            transition: border-color 0.2s, transform 0.2s;
+        }
 
-        <li><a href="contact.html">Contact</a></li>
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-3px);
+        }
 
-    </ul>
+        .card h2 {
+            color: #38bdf8;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
 
-</nav>
-<section id="skills">
+        .content-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
 
-    <h1>Skills</h1>
+        .content-list li {
+            color: #cbd5e1;
+            font-size: 0.97rem;
+            padding-left: 1.4rem;
+            position: relative;
+        }
 
-    <div class="skills-grid">
+        .content-list li::before {
+            content: "▸";
+            color: #38bdf8;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
 
-        <article class="card">
-            <h2>Programming</h2>
+        .actions {
+            margin-top: 2.5rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
 
-            <ul class="content-list">
-                <li>Python</li>
-                <li>String manipulation</li>
-                <li>Problem solving</li>
-                <li>Pseudocode</li>
-                <li>Flowcharts</li>
-            </ul>
-        </article>
+        .btn {
+            padding: 0.8rem 1.6rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: transform 0.15s, opacity 0.15s;
+        }
 
-        <article class="card">
-            <h2>Web Development</h2>
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
 
-            <ul class="content-list">
-                <li>HTML</li>
-                <li>Basic CSS</li>
-            </ul>
-        </article>
+        .btn-primary {
+            background: #38bdf8;
+            color: #0f172a;
+        }
 
-        <article class="card">
-            <h2>Other Skills</h2>
-
-            <ul class="content-list">
-                <li>Logical thinking</li>
-                <li>Problem solving</li>
-                <li>Communication</li>
-                <li>Teamwork</li>
-                <li>Organisation</li>
-            </ul>
-        </article>
-
-    </div>
-
-</section>
-
-<footer>
-
-    <p>
-        &copy; 2026 Dua Hassan
-    </p>
-
-    <p>
-        <a href="#skills">Back to top</a>
-    </p>
-
-</footer>
-
-</body>
-
-</html>
+        .btn-secondary
