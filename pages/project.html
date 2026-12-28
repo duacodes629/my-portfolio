@@ -1,219 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Dua Hassan</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background: #0f172a;
-            color: #e2e8f0;
-            line-height: 1.7;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        /* Navigation */
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1100px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 1.5rem 2rem;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .logo {
-            font-weight: 700;
-            font-size: 1.25rem;
-            color: #38bdf8;
-            text-decoration: none;
-            letter-spacing: 0.4px;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 1.75rem;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: #cbd5e1;
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        nav a:hover,
-        nav a.active {
-            color: #38bdf8;
-        }
-
-        /* Main Content */
-        .container {
-            max-width: 1100px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 3rem 2rem 4rem;
-            flex: 1;
-        }
-
-        .badge {
-            display: inline-block;
-            background: rgba(56, 189, 248, 0.12);
-            color: #38bdf8;
-            padding: 0.35rem 0.9rem;
-            border-radius: 999px;
-            font-size: 0.82rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            border: 1px solid rgba(56, 189, 248, 0.3);
-        }
-
-        .page-title {
-            font-size: 2.6rem;
-            color: #f8fafc;
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.5px;
-        }
-
-        .page-subtitle {
-            color: #94a3b8;
-            font-size: 1.05rem;
-            margin-bottom: 2.25rem;
-        }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .card {
-            background: #1e293b;
-            border: 1px solid #334155;
-            border-radius: 14px;
-            padding: 1.85rem;
-            display: flex;
-            flex-direction: column;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-            transition: border-color 0.2s, transform 0.2s;
-        }
-
-        .card:hover {
-            border-color: #38bdf8;
-            transform: translateY(-3px);
-        }
-
-        .card h2 {
-            color: #f8fafc;
-            font-size: 1.25rem;
-            margin-bottom: 0.6rem;
-        }
-
-        .card p {
-            color: #cbd5e1;
-            font-size: 0.96rem;
-            margin-bottom: 1.25rem;
-            flex: 1;
-        }
-
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-bottom: 1.25rem;
-        }
-
-        .tag {
-            background: #0f172a;
-            border: 1px solid #334155;
-            color: #94a3b8;
-            font-size: 0.78rem;
-            padding: 0.25rem 0.65rem;
-            border-radius: 6px;
-        }
-
-        .card-link {
-            color: #38bdf8;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.92rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-        }
-
-        .card-link:hover {
-            text-decoration: underline;
-        }
-
-        .actions {
-            margin-top: 2.5rem;
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 0.8rem 1.6rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: transform 0.15s, opacity 0.15s;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            opacity: 0.92;
-        }
-
-        .btn-primary {
-            background: #38bdf8;
-            color: #0f172a;
-        }
-
-        .btn-secondary {
-            border: 1px solid #334155;
-            color: #f8fafc;
-            background: #1e293b;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            border-top: 1px solid #1e293b;
-            color: #64748b;
-            font-size: 0.9rem;
-        }
-
-        footer a {
-            color: #38bdf8;
-            text-decoration: none;
-        }
-
-        @media (max-width: 768px) {
-            .page-title {
-                font-size: 2rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Dua Hassan</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #e2e8f0; line-height: 1.7; min-height: 100vh; display: flex; flex-direction: column; }
+    nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; width: 100%; margin: 0 auto; padding: 1.5rem 2rem; flex-wrap: wrap; gap: 1rem; }
+    .logo { font-weight: 700; font-size: 1.25rem; color: #38bdf8; text-decoration: none; }
+    nav ul { list-style: none; display: flex; gap: 1.75rem; flex-wrap: wrap; }
+    nav a { color: #cbd5e1; text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #38bdf8; }
+    .container { max-width: 1100px; width: 100%; margin: 0 auto; padding: 3rem 2rem 4rem; flex: 1; }
+    .badge { display: inline-block; background: rgba(56,189,248,0.12); color: #38bdf8; padding: 0.35rem 0.9rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 1rem; border: 1px solid rgba(56,189,248,0.3); }
+    .page-title { font-size: 2.6rem; color: #f8fafc; margin-bottom: 0.5rem; }
+    .page-subtitle { color: #94a3b8; font-size: 1.05rem; margin-bottom: 2.25rem; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 1.85rem; display: flex; flex-direction: column; transition: border-color 0.2s, transform 0.2s; }
+    .card:hover { border-color: #38bdf8; transform: translateY(-3px); }
+    .card h2 { color: #f8fafc; font-size: 1.25rem; margin-bottom: 0.6rem; }
+    .card p { color: #cbd5e1; font-size: 0.96rem; margin-bottom: 1.25rem; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+    .tag { background: #0f172a; border: 1px solid #334155; color: #94a3b8; font-size: 0.78rem; padding: 0.25rem 0.65rem; border-radius: 6px; }
+    .card-link { color: #38bdf8; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .card-link:hover { text-decoration: underline; }
+    .actions { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn-primary { background: #38bdf8; color: #0f172a; }
+    .btn-secondary { border: 1px solid #334155; color: #f8fafc; background: #1e293b; }
+    footer { text-align: center; padding: 2rem; border-top: 1px solid #1e293b; color: #64748b; font-size: 0.9rem; }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
 </head>
 <body>
-    <nav id="top">
-        <a href="index.html" class="
+  <nav id="top">
+    <a href="index.html" class="logo">Dua Hassan</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="project.html" class="active">Projects</a></li>
+    </ul>
+  </nav>
+  <main class="container">
+    <span class="badge">Selected Work &amp; Coursework</span>
+    <h1 class="page-title">Projects</h1>
+    <p class="page-subtitle">A collection of my web development, Python programming, and software design projects.</p>
+    <div class="projects-grid">
+      <article class="card">
+        <h2>Personal Portfolio Website</h2>
+        <p>Designed, built, and deployed a responsive multi-page portfolio website with clean navigation, modern dark UI, and accessibility-focused layouts hosted on my custom domain via GitHub Pages.</p>
+        <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive Design</span><span class="tag">GitHub Pages</span></div>
+        <a href="https://github.com/duacodes629/my-portfolio" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub &rarr;</a>
+      </article>
+      <article class="card">
+        <h2>Python Programming Practice</h2>
+        <p>Hands-on Python exercises and small scripts focused on variables, strings, string manipulation, control flow, and structured problem-solving.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Logic</span><span class="tag">Problem Solving</span></div>
