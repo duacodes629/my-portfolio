@@ -193,3 +193,120 @@
 
         .btn {
             padding: 0.8rem 1.6rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: transform 0.15s, opacity 0.15s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+
+        .btn-primary {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .btn-secondary {
+            border: 1px solid #334155;
+            color: #f8fafc;
+            background: #1e293b;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav id="top">
+        <a href="index.html" class="logo">Dua Hassan</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html" class="active">Experience</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="project.html">Projects</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <span class="badge">Practical &amp; Placement Background</span>
+        <h1 class="page-title">Experience</h1>
+        <p class="page-subtitle">Hands-on teamwork, communication, and independent development experience.</p>
+
+        <div class="experience-list">
+            <article class="card">
+                <div class="card-header">
+                    <h2>Independent Web &amp; Python Projects</h2>
+                    <span class="date-pill">2026 &ndash; Present</span>
+                </div>
+                <p class="role-subtitle">Front-End Web Developer &amp; Computer Science Student</p>
+                <ul>
+                    <li>Built and deployed a responsive personal portfolio website using HTML5, CSS3, and custom domain hosting via GitHub Pages.</li>
+                    <li>Practised structured programming, algorithm design, flowcharts, and pseudocode alongside Python scripting.</li>
+                    <li>Applied accessibility and clarity principles from Health &amp; Social Care to create clean, easy-to-navigate web interfaces.</li>
+                </ul>
+                <div class="tags">
+                    <span class="tag">HTML5 &amp; CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">GitHub Pages</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <h2>Nursery School Placement</h2>
+                    <span class="date-pill">175 Hours &middot; 2 Years</span>
+                </div>
+                <p class="role-subtitle">BTEC Health and Social Care Placement</p>
+                <ul>
+                    <li>Developed strong communication and interpersonal skills working with staff, families, and children.</li>
+                    <li>Collaborated effectively as part of a professional multidisciplinary team.</li>
+                    <li>Strengthened responsibility, time management, and organisational skills in a structured environment.</li>
+                    <li>Gained practical awareness of inclusion, accessibility, and adapting communication to different needs.</li>
+                </ul>
+                <div class="tags">
+                    <span class="tag">Teamwork</span>
+                    <span class="tag">Communication</span>
+                    <span class="tag">Organisation</span>
+                    <span class="tag">Accessibility</span>
+                </div>
+            </article>
+        </div>
+
+        <div class="actions">
+            <a href="skills.html" class="btn btn-primary">Explore My Skills</a>
+            <a href="project.html" class="btn btn-secondary">View Projects</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dua Hassan &middot; <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
