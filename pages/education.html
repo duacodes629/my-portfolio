@@ -1,100 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Education | Dua Hassan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    <link rel="stylesheet" href="../styles/style.css">
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
 
-   
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #38bdf8;
+            text-decoration: none;
+            letter-spacing: 0.4px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.75rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #38bdf8;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 960px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 3rem 2rem 4rem;
+            flex: 1;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.12);
+            color: #38bdf8;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        .page-title {
+            font-size: 2.6rem;
+            color: #f8fafc;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .page-subtitle {
+            color: #94a3b8;
+            font-size: 1.05rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .education-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            padding: 2rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            transition: border-color 0.2s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .card h2 {
+            color: #f8fafc;
+            font-size: 1.35rem;
+        }
+
+        .date-pill {
+            background: rgba(56, 189, 248, 0.12);
+            color: #38bdf8;
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+
+        .institution {
+            color: #38bdf8;
+            font-weight: 600;
+            font-size: 0.98rem;
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 0.98rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 0.8rem;
+            padding: 0.25rem 0.65rem;
+            border-radius: 6px;
+        }
+
+        .actions {
+            margin-top: 2.5rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.8rem 1.6rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: transform 0.15s, opacity 0.15s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+
+        .btn-primary {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .btn-secondary {
+            border: 1px solid #334155;
+            color: #f8fafc;
+            background: #1e293b;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
 </head>
-
-
-
 <body>
-    <nav>
+    <nav id="top">
+        <a href="index.html" class="logo">Dua Hassan</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="education.html" class="active">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="project.html">Projects</a></li>
+        </ul>
+    </nav>
 
-    <ul>
+    <main class="container">
+        <span class="badge">Academic Background</span>
+        <h1 class="page-title">Education</h1>
+        <p class="page-subtitle">Combining Computer Science fundamentals with a strong foundation in accessibility and human-centred design.</p>
 
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="about.html">About Me</a></li>
-
-        <li><a href="education.html">Education</a></li>
-
-        <li><a href="experience.html">Experience</a></li>
-
-        <li><a href="skills.html">Skills</a></li>
-
-        <li><a href="project.html">Projects</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-    </ul>
-
-
-</nav>
-
-<section id="education">
-
-    <h1>Education</h1>
-
-    <article class="card">
-
-        <h2>BSc (Hons) Computer Science</h2>
-
-        <p>
-            <strong>University Academy 92 Manchester</strong>
-        </p>
-
-        <p>
-            September 2026 - 2029
-        </p>
-
-        <p>
-            I am starting my BSc (Hons) Computer Science degree in
-            September 2026. During my degree, I aim to develop my
-            programming skills, build projects and strengthen my
-            understanding of Computer Science.
-        </p>
-
-    </article>
-
-    <article class="card">
-
-        <h2>Level 3 Extended Diploma in Health and Social Care</h2>
-
-        <p>
-            I completed a Level 3 Extended Diploma in Health and Social Care
-            before deciding to pursue Computer Science.
-        </p>
-
-        <p>
-            As part of my studies, I completed 175 hours of placement
-            experience in a nursery school over two years.
-        </p>
-
-    </article>
-
-</section>
-
-<footer>
-
-    <p>
-        &copy; 2026 Dua Hassan
-    </p>
-
-    <p>
-        <a href="#education">Back to top</a>
-    </p>
-
-</footer>
-
-</body>
-
-</html>
+        <div class="education-list">
+            <article class="card">
+                <div class="card-header">
+                    <h2>BSc (Hons) Computer Science</h2>
+                    <span class="date-pill">Sep 2026 &ndash; 2029</span>
+                </div>
+                <p class="institution">University Academy 92 (UA92) Manchester</p>
+                <p>
+                    Currently developing strong foundations in programming, web development,
+                    algorithm design, and structured software engineering through hands-on
+                    course
